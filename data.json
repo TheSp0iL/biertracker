@@ -1,5 +1,5 @@
 {
-  "updatedAt": "05.12.2026 12:56",
+  "updatedAt": "05.12.2026 21:04",
   "players": [
     {
       "rank": 1,
@@ -7,11 +7,11 @@
     },
     {
       "rank": 2,
-      "name": "Marlen"
+      "name": "SektQueen"
     },
     {
       "rank": 3,
-      "name": "SektQueen"
+      "name": "Marlen"
     },
     {
       "rank": 4,
@@ -23,19 +23,19 @@
     },
     {
       "rank": 6,
-      "name": "EuroEddi"
-    },
-    {
-      "rank": 7,
       "name": "Alex"
     },
     {
+      "rank": 7,
+      "name": "EuroEddi"
+    },
+    {
       "rank": 8,
-      "name": "Elkebelke"
+      "name": "VT"
     },
     {
       "rank": 9,
-      "name": "VT"
+      "name": "Elkebelke"
     },
     {
       "rank": 10,
@@ -43,11 +43,11 @@
     },
     {
       "rank": 11,
-      "name": "Allgäuer57"
+      "name": "Brasil"
     },
     {
-      "rank": 12,
-      "name": "Brasil"
+      "rank": 11,
+      "name": "Allgäuer57"
     },
     {
       "rank": 13,

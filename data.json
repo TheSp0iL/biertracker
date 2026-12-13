@@ -1,5 +1,5 @@
 {
-  "updatedAt": "12.12.2026 11:36",
+  "updatedAt": "13.12.2026 03:32",
   "players": [
     {
       "rank": 1,
@@ -11,19 +11,19 @@
     },
     {
       "rank": 3,
-      "name": "Marlen"
-    },
-    {
-      "rank": 4,
       "name": "MiaSanBier"
     },
     {
+      "rank": 4,
+      "name": "EuroEddi"
+    },
+    {
       "rank": 5,
-      "name": "Alex"
+      "name": "Marlen"
     },
     {
       "rank": 6,
-      "name": "EuroEddi"
+      "name": "Alex"
     },
     {
       "rank": 7,

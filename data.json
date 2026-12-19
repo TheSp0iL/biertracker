@@ -1,5 +1,5 @@
 {
-  "updatedAt": "19.12.2026 13:42",
+  "updatedAt": "19.12.2026 17:58",
   "players": [
     {
       "rank": 1,
@@ -7,19 +7,19 @@
     },
     {
       "rank": 2,
-      "name": "SektQueen"
-    },
-    {
-      "rank": 3,
       "name": "MiaSanBier"
     },
     {
+      "rank": 3,
+      "name": "SektQueen"
+    },
+    {
       "rank": 4,
-      "name": "Alex"
+      "name": "Marlen"
     },
     {
       "rank": 5,
-      "name": "Marlen"
+      "name": "Alex"
     },
     {
       "rank": 6,
@@ -27,26 +27,26 @@
     },
     {
       "rank": 7,
-      "name": "Adrian"
-    },
-    {
-      "rank": 7,
       "name": "VT"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "Wolle"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Elkebelke"
+    },
+    {
+      "rank": 10,
+      "name": "Adrian"
     },
     {
       "rank": 11,
       "name": "Allgäuer57"
     },
     {
-      "rank": 12,
+      "rank": 11,
       "name": "Biervorzehn"
     },
     {
